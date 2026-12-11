@@ -179,7 +179,8 @@
           <li class="pill-list-completed">Completed</li>
         </ul>
         <div class="card-footer">
-          <a href="https://github.com/DMFriends/sequence" target="_blank" class="link">Source code</a>
+          <a href="https://github.com/DMFriends/sequence-java" target="_blank" class="link">Java source code</a>
+          <a href="https://github.com/DMFriends/sequence-python" target="_blank" class="link">Python source code</a>
         </div>
       </div>
     </article>
