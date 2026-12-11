@@ -214,6 +214,21 @@
 
   <div class="grid">
     <article class="card project">
+      <h3>2026</h3>
+      <p class="card-subtitle">
+        My solutions to the 2026 Advent of Code puzzles.
+      </p>
+      <div class="card-bottom">
+        <ul class="pill-list">
+          <li>Java</li>
+        </ul>
+        <div class="card-footer">
+          <a href="https://github.com/DMFriends/aoc/tree/main/src/main/java/_2026" target="_blank" class="link">Solutions</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card project">
       <h3>2025</h3>
       <p class="card-subtitle">
         My solutions to the 2025 Advent of Code puzzles.
